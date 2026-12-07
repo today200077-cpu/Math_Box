@@ -1,0 +1,89 @@
+# =====================================
+# Delphi Source Files
+# =====================================
+
+# Keep source and project files
+# *.pas
+# *.dfm
+# *.dpr
+# *.dproj
+# *.groupproj
+# *.inc
+# *.res
+# *.dpk
+# *.dsk
+
+# =====================================
+# Compiled Files
+# =====================================
+
+*.dcu
+*.exe
+*.dll
+*.bpl
+*.dcp
+*.obj
+*.o
+*.hpp
+*.lib
+*.a
+*.so
+
+# =====================================
+# Debug / Release Output
+# =====================================
+
+Win32/
+Win64/
+Debug/
+Release/
+Linux64/
+Android/
+iOSDevice64/
+
+# =====================================
+# Delphi IDE Temporary Files
+# =====================================
+
+*.identcache
+*.local
+*.stat
+*.dproj.local
+*.groupproj.local
+*.skincfg
+*.~*
+
+# =====================================
+# Backup / Temporary Files
+# =====================================
+
+*.bak
+*.tmp
+*.temp
+*.old
+*.orig
+*.log
+
+# =====================================
+# IDE User Settings
+# =====================================
+
+*.dsk
+*.identcache
+
+# =====================================
+# Excel / Measurement Temporary Files
+# =====================================
+
+~$*.xlsx
+~$*.xls
+*.xlsx.tmp
+*.csv.tmp
+
+# =====================================
+# OS Files
+# =====================================
+
+Thumbs.db
+.DS_Store
+desktop.ini
